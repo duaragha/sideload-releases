@@ -200,6 +200,14 @@
       },
       "versions": [
         {
+          "version": "1.41.0.124",
+          "date": "2026-12-09T21:21:15.993000+00:00",
+          "localizedDescription": "Locket iOS 1.41.0.124.",
+          "downloadURL": "https://github.com/duaragha/sideload-releases/releases/download/locket-v1.41.0.124/Locket-1.41.0.124-ios-unsigned.ipa",
+          "size": 9986845,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.36.0.122",
           "date": "2026-12-02T20:07:47.942000+00:00",
           "localizedDescription": "Locket iOS 1.36.0.122.",
