@@ -29,6 +29,14 @@
       },
       "versions": [
         {
+          "version": "35.35.71.46",
+          "date": "2026-12-16T21:54:09.951000+00:00",
+          "localizedDescription": "Atrium iOS 35.35.71.46.",
+          "downloadURL": "https://github.com/duaragha/sideload-releases/releases/download/atrium-v35.35.71.46/Atrium-35.35.71.46-ios-unsigned.ipa",
+          "size": 3212336,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "35.31.68.43",
           "date": "2026-12-16T18:59:46.513000+00:00",
           "localizedDescription": "Atrium iOS 35.31.68.43.",
